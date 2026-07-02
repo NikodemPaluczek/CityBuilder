@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16d7c9ea5b14ade4ab29e82ac2e77402, type: 3}
+  m_Name: CafeData
+  m_EditorClassIdentifier: 
+  BuildingName: Cafe
+  PlacementPrefab: {fileID: 8191540872145962421, guid: abfe08ada062d3a4996089d602f6f959, type: 3}
+  FinishedBuildingPrefab: {fileID: -9129056176466499998, guid: 4d9d51fe4cfc58b4d88c46856939f202, type: 3}
+  BuildingTime: 3
+  SellPrice: 200
+  BuyPrice: 1000
+  incomePerCustomer: 200

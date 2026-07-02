@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1af30c5a76940fd4a9cb4d2d657a4b90, type: 3}
+  m_Name: ResidentialData
+  m_EditorClassIdentifier: 
+  BuildingName: Residential
+  PlacementPrefab: {fileID: 9180867031809032805, guid: 09703b26a10010e4a9045e40d322cc61, type: 3}
+  FinishedBuildingPrefab: {fileID: 4429911230362498936, guid: 999188e1a84be4842bc163d6da8517aa, type: 3}
+  BuildingTime: 2
+  SellPrice: 500
+  BuyPrice: 1000
+  StartingResidents: 4
+  MaxResidents: 10
+  ResidentsGenerationPerHour: 1
+  Residents:
+  - {fileID: 6989337265969338277, guid: 8fa4d09f20590fb488489ef36074dd79, type: 3}
+  - {fileID: -3130051274665609926, guid: bdfe2615ae1b6f64da6cf1c1cb1baa73, type: 3}
+  - {fileID: 2386972705141523850, guid: a3a9542f8c75f0c419c1e1e2819a6de3, type: 3}
+  - {fileID: 3786943242984698169, guid: 14760e1f00f529b4c86cc932eaa9bff4, type: 3}
+  - {fileID: 7447553393139952464, guid: 96f90d7e54d892549b355b69cfdcf9c0, type: 3}
+  - {fileID: 4658073210980614898, guid: 3ec56ee366c054843a64a52acc584ce6, type: 3}
+  - {fileID: 8219118509743695255, guid: aa99120e22be6644f8108eca8cefed42, type: 3}
+  - {fileID: 2957050457451816994, guid: 792102fc4c81f454cba4aece26f5a16a, type: 3}
+  - {fileID: 2331756075289522609, guid: 2f25a2d8c254faf42b466b10224db3f2, type: 3}
+  - {fileID: 4824148249814913197, guid: 8a6df4069a916f746a64ec0a6ee309a4, type: 3}
+  - {fileID: 5095280285790067519, guid: 3efcc5323f4a1a94e8c353df3853716e, type: 3}

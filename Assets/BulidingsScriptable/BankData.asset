@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e83802e5199a289419317d2650eb8e51, type: 3}
+  m_Name: BankData
+  m_EditorClassIdentifier: 
+  BuildingName: Bank
+  PlacementPrefab: {fileID: 4326955182122507611, guid: 27868dd003795094ba4283e48f36e2c8, type: 3}
+  FinishedBuildingPrefab: {fileID: 1495332310473730217, guid: 94eeff5e6ba17804aa95b1386c94c1c6, type: 3}
+  BuildingTime: 5
+  SellPrice: 500
+  BuyPrice: 5000
+  incomePerMinute: 100
